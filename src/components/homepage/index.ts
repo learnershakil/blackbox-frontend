@@ -1,0 +1,6 @@
+export { HeroSection } from './HeroSection'
+export { FeaturedProducts } from './FeaturedProducts'
+export { CategoryGrid } from './CategoryGrid'
+export { PromotionalBanners } from './PromotionalBanners'
+export { CustomerTestimonials } from './CustomerTestimonials'
+export { HomePage } from './HomePage'
